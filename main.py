@@ -20,6 +20,6 @@ def actualizar_productos(id: int, nombre: str):
 
 @app.delete("/productos/{id}")
 def eliminar_productos(id: int, nombre: str):
-    eliminado = productos.pop(id)
+   
     return {"mensaje": "Producto actualizado", "producto": eliminado}
 
